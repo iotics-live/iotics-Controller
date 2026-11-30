@@ -35,6 +35,19 @@ comparison to installing any other Home Assistant add-on.
 
 Notice: This add-on currently serves as a backend for the iotics mobile & tablet applications. A webapp version is currently under development.
 
+## Requirements
+
+**Iotics only works on Home Assistant Operating System (HAOS).** It is an add-on, and add-ons exist only on HAOS. It does not work with Home Assistant installed on its own without HAOS (Home Assistant Container / Docker, or Home Assistant Core).
+
+## Supported devices
+
+From version 0.13.3 the Iotics Controller needs a 64-bit Home Assistant OS system:
+
+- 64-bit ARM (aarch64): Home Assistant Green and Yellow, Raspberry Pi 3 / 4 / 5 with the 64-bit Home Assistant OS, ODROID-N2 / C4 / M1 and similar
+- 64-bit Intel / AMD (amd64): mini PCs, NUCs and virtual machines
+
+**32-bit devices are not supported.** This means 32-bit ARM systems (armhf / armv7), for example Raspberry Pi 1, Zero and 2, a Raspberry Pi 3 or 4 running the 32-bit Home Assistant OS, ODROID-XU4 and ASUS Tinker Board. These installations stay on version 0.12.122 and are not offered newer versions. Home Assistant itself no longer supports 32-bit systems.
+
 ## Support
 
 - if you have a suggestion, why not let us know [here](https://github.com/iotics-live/iotics-Controller/pulls). 

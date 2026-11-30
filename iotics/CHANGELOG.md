@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.3] - 2026-11-30
+### Changed
+- Ready for cameras: this version includes camera support, which arrives with the next iotics app update
+- Big update of the controller: newer, faster and safer base (.NET 10)
+- Much lower CPU and memory use, especially on installations with a long device history
+- History is kept for the past 3 months; older device activity and logs are removed automatically
+- Your data now lives in the add-on's own folder and is included in Home Assistant backups of the add-on. The move happens by itself on the first start; the old folder is kept under a new name, nothing is deleted
+- Safer logins: every installation signs its logins with its own key. Everyone signs in once after this update
+- Clearer messages in the add-on log when something goes wrong at start
+- Works with the current iotics app and with the new iotics app
+- 64-bit only (Intel/AMD and ARM 64-bit). 32-bit devices are not supported (for example Raspberry Pi 1, Zero and 2, a Raspberry Pi 3 or 4 on the 32-bit Home Assistant OS, ODROID-XU4, ASUS Tinker Board): they stay on 0.12.122 and are not offered this update
+
 ## [0.12.122] - 2026-05-17
 ### Changed
 - Support import for Camera devices
