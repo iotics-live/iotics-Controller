@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.7] - 2026-12-02
+### Changed
+- Faster scenes: all devices of a scene now switch at the same time instead of one after another. Scenes and automations made in the iotics app switch over by themselves the first time they run from the app; automations you made in Home Assistant are never changed
+- Importing from Home Assistant no longer offers devices that are disabled in Home Assistant (they could only show as unavailable)
+- Ready for the AC LED on/off button in the next iotics app update (for ACs that have a light, e.g. Sensibo)
+
 ## [0.13.3] - 2026-11-30
 ### Changed
 - Ready for cameras: this version includes camera support, which arrives with the next iotics app update
