@@ -1,6 +1,6 @@
 {
   "name": "Iotics",
-  "version": "0.13.7",
+  "version": "0.13.8",
   "slug": "Iotics",
   "image": "iotics/iotics-controller",
   "description": "A server-client smart home system. Requires Home Assistant OS (HAOS), 64-bit",
