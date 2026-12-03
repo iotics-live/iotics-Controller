@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.13] - 2026-12-03
+### Fixed
+- After a Home Assistant update or restart, devices could show as offline in the iotics app until the iotics controller was restarted. The controller now reconnects to Home Assistant by itself within seconds and sends the app the current state of every device
+- A broken Home Assistant connection could stop the whole controller (Home Assistant then restarted it). This no longer happens
+### Changed
+- A location now keeps its Home Assistant connection unless an admin changes it on purpose. Connecting a location to a different Home Assistant address is refused unless the admin confirms it in the iotics app (System page). A connect that fails no longer changes anything
+
 ## [0.13.8] - 2026-12-03
 ### Changed
 - Import: the iotics app can now also list devices that are disabled in Home Assistant (with its new "Show disabled devices" tick, coming in the next app update). Without it, nothing changes: disabled devices stay hidden
