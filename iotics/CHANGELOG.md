@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.15] - 2026-12-09
+### Fixed
+- Emails from the controller work again: the email confirmation code, the email removal code, the passcode reminder and the owner password recovery. Adding an email in the iotics app could hang during set-up or end in "Bad Request" because the controller's mail service no longer accepted its login. The controller now sends through a new mail service (sender DoNotReply@iotics.live - check your spam folder the first time)
+### Changed
+- When an email cannot be sent, the app now gets a clear message ("The email could not be sent right now. Please try again later.") instead of an empty error, and creating a user no longer fails because of it (the email simply stays unconfirmed)
+
 ## [0.13.13] - 2026-12-03
 ### Fixed
 - After a Home Assistant update or restart, devices could show as offline in the iotics app until the iotics controller was restarted. The controller now reconnects to Home Assistant by itself within seconds and sends the app the current state of every device
