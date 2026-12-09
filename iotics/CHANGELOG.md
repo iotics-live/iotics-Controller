@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.17] - 2026-12-09
+### Fixed
+- Installing the controller from the iotics app on a server that already has it could leave the location showing "Reconnecting…" for Home Assistant on the System page until an admin disconnected and connected it again. A location that is already connected now keeps its Home Assistant connection, and the controller saves a long-lived Home Assistant token instead of the app's short sign-in token
+
 ## [0.13.15] - 2026-12-09
 ### Fixed
 - Emails from the controller work again: the email confirmation code, the email removal code, the passcode reminder and the owner password recovery. Adding an email in the iotics app could hang during set-up or end in "Bad Request" because the controller's mail service no longer accepted its login. The controller now sends through a new mail service (sender DoNotReply@iotics.live - check your spam folder the first time)
