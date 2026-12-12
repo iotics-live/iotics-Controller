@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.19] - 2026-12-12
+### Changed
+- Fixed: after Home Assistant moved to a new address (for example a new subnet), the controller's own page kept loading and signing in with the new address did not get through. The controller now stops waiting on the old address for every request, and a new address typed on the controller's page replaces the old one
+
 ## [0.13.17] - 2026-12-09
 ### Fixed
 - Installing the controller from the iotics app on a server that already has it could leave the location showing "Reconnecting…" for Home Assistant on the System page until an admin disconnected and connected it again. A location that is already connected now keeps its Home Assistant connection, and the controller saves a long-lived Home Assistant token instead of the app's short sign-in token
