@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.20] - 2026-12-12
+### Changed
+- Fixed: when Home Assistant no longer answers at its saved address (for example after it moved to a new subnet), the controller's page and sign-in screen opened very slowly. The controller now checks the saved address once, briefly, and answers right away while it is unreachable, so the new address can be entered without waiting
+
 ## [0.13.19] - 2026-12-12
 ### Changed
 - Fixed: after Home Assistant moved to a new address (for example a new subnet), the controller's own page kept loading and signing in with the new address did not get through. The controller now stops waiting on the old address for every request, and a new address typed on the controller's page replaces the old one
